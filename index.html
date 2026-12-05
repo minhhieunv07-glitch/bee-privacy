@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy policy — SubStudy</title>
+    <style>
+      :root { color-scheme: light; --ink: #1f2937; --muted: #6b7280; --line: #e5e7eb; --brand: #f29901; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #fafafa; color: var(--ink); font: 16px/1.65 system-ui, "Segoe UI", Roboto, Arial, sans-serif; }
+      header { border-top: 6px solid var(--brand); background: #fff; border-bottom: 1px solid var(--line); padding: 28px 24px; }
+      header h1 { margin: 0; font-size: 24px; }
+      header p { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+      main { max-width: 720px; margin: 0 auto; padding: 28px 24px 64px; }
+      h2 { font-size: 18px; margin: 32px 0 10px; }
+      li { margin: 6px 0; }
+      code { background: #f1f1f1; border-radius: 4px; padding: 1px 5px; font-size: 14px; }
+      footer { max-width: 720px; margin: 0 auto; padding: 0 24px 40px; color: var(--muted); font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Privacy policy — SubStudy</h1>
+      <p>Publisher: bee · Last updated: 5 December 2026</p>
+    </header>
+    <main>
+      <p>
+        This policy covers the <strong>SubStudy</strong> browser extension ("the extension"), published by bee. It is
+        written to be short and complete: the extension is small, and so is the list of things it does with data.
+      </p>
+
+      <h2>What the extension stores</h2>
+      <p>The extension keeps two kinds of information, and both stay inside your browser on your own device:</p>
+      <ul>
+        <li><strong>Your settings:</strong> the subtitle language you prefer, the language explanations are written in, replay options, and the websites you turned SubStudy on for.</li>
+        <li><strong>The sentences you save:</strong> the sentence, the word you clicked and its meaning, the address and title of the page it came from, and the moment in the video.</li>
+      </ul>
+      <p>
+        They are kept in the browser's local extension storage (<code>chrome.storage.local</code>). There is no account,
+        no sign-in and no cloud sync.
+      </p>
+
+      <h2>What leaves your browser</h2>
+      <ul>
+        <li>
+          <strong>When you click a word</strong>, the extension asks a public dictionary service for its meaning. That
+          request contains the word and nothing else. The services are <code>dictionaryapi.dev</code> for English and the
+          Wiktionary edition of the language you chose for explanations (for example <code>vi.wiktionary.org</code>).
+          Those services receive the request directly from your browser, under their own policies.
+        </li>
+        <li>
+          <strong>On players that only list their subtitle tracks</strong> (for example TED), the extension downloads the
+          subtitle file from the same media server the player itself uses.
+        </li>
+      </ul>
+      <p>
+        That is all. If you never click a word, nothing leaves your browser. The extension contains no analytics, no
+        advertising code and no telemetry, and it does not collect your browsing history.
+      </p>
+
+      <h2>Permissions</h2>
+      <ul>
+        <li><strong>storage</strong> — keeps your settings and saved sentences on your device.</li>
+        <li><strong>activeTab, scripting</strong> — run SubStudy on the page where you click the toolbar button and choose "Turn on for this page".</li>
+        <li><strong>Optional site access</strong> — asked for only if you choose "Keep it on for this site", one site at a time. You can remove it from the toolbar popup at any moment.</li>
+      </ul>
+      <p>On YouTube, the extension reads the captions that the player itself downloads, in order to display them.</p>
+
+      <h2>Your choices, and deleting data</h2>
+      <ul>
+        <li>Delete a single sentence on the vocabulary page, or all of them with "Delete all".</li>
+        <li>Export your sentences to a CSV file at any time.</li>
+        <li>Uninstalling the extension removes everything the extension stored.</li>
+      </ul>
+
+      <h2>Other bee tools</h2>
+      <p>
+        SubStudy belongs to a small family of tools for learning with video. When another bee tool is installed
+        (Video Learning Toolkit), the toolbar popups show one shared on/off panel. The tools only tell each other
+        whether they are switched on; no browsing data is exchanged between them.
+      </p>
+
+      <h2>Children</h2>
+      <p>The extension is not directed at children and does not collect personal information from anyone.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>If the way the extension handles data ever changes, this page is updated before that version is released.</p>
+
+      <h2>Contact</h2>
+      <p>bee — <a href="mailto:bee14042007@gmail.com">bee14042007@gmail.com</a></p>
+    </main>
+    <footer>Applies to SubStudy versions 0.3.0 and later.</footer>
+  </body>
+</html>
