@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Privacy policy — Immersion Tracker</title>
+    <title>Privacy policy — Propolis</title>
     <style>
       :root { color-scheme: light; --ink: #1f2937; --muted: #6b7280; --line: #e5e7eb; --brand: #f29901; }
       * { box-sizing: border-box; }
@@ -20,21 +20,23 @@
   </head>
   <body>
     <header>
-      <h1>Privacy policy — Immersion Tracker</h1>
-      <p>Publisher: bee · Last updated: 6 December 2026</p>
+      <h1>Privacy policy — Propolis</h1>
+      <p>Publisher: bee · Last updated: 10 December 2026</p>
     </header>
     <main>
       <p>
-        This policy covers the <strong>Immersion Tracker</strong> browser extension ("the extension"), published by
-        bee. It is written to be short and complete: the extension is small, and so is the list of things it does
-        with data.
+        This policy covers the <strong>Propolis</strong> browser extension ("the extension"), published by bee
+        (previously listed as "Immersion Tracker"). It is written to be short and complete: the extension is small,
+        and so is the list of things it does with data.
       </p>
 
       <h2>What the extension stores</h2>
-      <p>The extension keeps two kinds of information, and both stay inside your browser on your own device:</p>
+      <p>The extension keeps the following, and all of it stays inside your browser on your own device:</p>
       <ul>
-        <li><strong>Your settings:</strong> the languages you are learning, which one is active, your daily goal, and the sites you turned tracking on for.</li>
+        <li><strong>Your settings:</strong> the languages you are learning, which one is active, your daily goal, the sites you turned tracking on for, and your subtitle-bar preferences (subtitle language, the language explanations are written in, replay options).</li>
         <li><strong>The time it counts:</strong> for each day, language and kind of activity (listening or reading), how many seconds were spent and on which site. It stores durations, never titles, addresses or content of what you watched or read.</li>
+        <li><strong>The sentences you save:</strong> the sentence, the word you clicked and its meaning, the address and title of the page it came from, and the moment in the video.</li>
+        <li><strong>Your slime:</strong> the pet that grows from your study time — its colours, growth and the name you give it.</li>
       </ul>
       <p>
         They are kept in the browser's local extension storage (<code>chrome.storage.local</code>). There is no
@@ -42,31 +44,52 @@
       </p>
 
       <h2>What leaves your browser</h2>
-      <p>
-        Nothing. The extension contains no analytics, no advertising code and no telemetry, and it makes no network
-        requests at all. It does not collect your browsing history: it only notices, on the sites you turned it on
-        for, whether a video or audio is playing right now, and for how long.
-      </p>
+      <p>The extension contains no analytics, no advertising code and no telemetry, and it does not collect your browsing history. Two things do leave your browser, and only these:</p>
+      <ul>
+        <li>
+          <strong>When you click a word</strong>, the extension asks a public dictionary service for its meaning. That
+          request contains the word and nothing else. The services are <code>dictionaryapi.dev</code> for English and the
+          Wiktionary edition of the language you chose for explanations (for example <code>vi.wiktionary.org</code>).
+          Those services receive the request directly from your browser, under their own policies. If you never click a
+          word, nothing is sent.
+        </li>
+        <li>
+          <strong>On players that only list their subtitle tracks</strong> (for example TED), the extension downloads the
+          subtitle file from the same media server the player itself uses.
+        </li>
+      </ul>
 
       <h2>What it runs on</h2>
       <p>
-        Nothing runs on any website until you ask for it. When you press "Track time on this site" in the toolbar
-        popup, the extension asks your permission for that one site and starts its counting script there. You can
-        stop it for that site the same way, and the master switch pauses every site at once without forgetting them.
+        Nothing runs on any website until you ask for it. When you press "Turn on this site" in the toolbar popup, the
+        extension asks your permission for that one site and starts its counting script and the subtitle bar there. You
+        can stop it for that site the same way, and the master switch pauses every site at once without forgetting them.
       </p>
+
+      <h2>Permissions</h2>
+      <ul>
+        <li><strong>storage</strong> — keeps your settings, saved sentences, tracked time and slime on your device.</li>
+        <li><strong>activeTab, scripting</strong> — run the extension on the page where you click the toolbar button and choose "Turn on this site".</li>
+        <li><strong>Optional site access</strong> — asked for only when you turn a site on, one site at a time. You can remove it from the toolbar popup at any moment.</li>
+      </ul>
+      <p>On YouTube, the extension reads the captions that the player itself downloads, in order to display them.</p>
 
       <h2>Deleting your data</h2>
       <p>
-        The settings page has an "Export everything as JSON" button and a "Delete all tracked time" button. Removing
-        the extension removes everything it stored.
+        The settings page has an "Export everything as JSON" button and a "Delete all tracked time" button. You can
+        delete a single saved sentence on the vocabulary page, or all of them at once. Removing the extension removes
+        everything it stored.
       </p>
 
       <h2>The bee family</h2>
       <p>
-        Immersion Tracker is one of the "bee" tools published by bee. When more than one bee tool is installed, they
-        recognize each other locally to show one shared on/off panel in their popups. This handshake happens between
-        the extensions inside your browser; it sends nothing to any server.
+        Propolis is one of the "bee" tools published by bee. When more than one bee tool is installed, they recognize
+        each other locally to show one shared on/off panel in their popups. This handshake happens between the extensions
+        inside your browser; it sends nothing to any server.
       </p>
+
+      <h2>Children</h2>
+      <p>The extension is not directed at children and does not collect personal information from anyone.</p>
 
       <h2>Changes to this policy</h2>
       <p>If the extension ever starts doing something with data that this policy does not describe, the policy will be updated first, and the extension will not ship the change before it does.</p>
@@ -74,6 +97,6 @@
       <h2>Contact</h2>
       <p>Questions about this policy: <code>bee14042007@gmail.com</code></p>
     </main>
-    <footer>bee · Immersion Tracker · <a href="https://minhhieunv07-glitch.github.io/bee-privacy/" style="color: inherit;">bee tools' policies</a></footer>
+    <footer>bee · Propolis · applies to versions 0.2.0 and later · <a href="https://minhhieunv07-glitch.github.io/bee-privacy/" style="color: inherit;">bee tools' policies</a></footer>
   </body>
 </html>
